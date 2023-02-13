@@ -26,7 +26,8 @@ As their name implies, Doodles NFTs are simple portraits of multicolored cartoon
 Doodles were launched in October 2021. 504 Doodles were minted and set aside as reserve tokens for the project’s founders. Half of the creator earnings taken from secondary sales have gone toward the Doodlebank, which serves as a collectively managed source of funding for Doodles community initiatives. The Doodlebank was seeded with approximately 420 [ETH](https://www.kraken.com/learn/buy-ethereum-eth/) after all 10,000 NFTs were sold via the whitelist and preliminary sales.
 
 Through the community voting process, offshoot collections have been funded by the Doodlebank treasury. The Pukenza collection, for example, combines the Doodles’ color palette with generative art inspired by Tyler Hobbs’ Fidenza NFT project within the Art Blocks collection.
-![image](https://user-images.githubusercontent.com/125301714/218538148-878884df-4856-4b7e-ae76-b6183c44bd89.png)
+![imageedit_1_7826808134](https://user-images.githubusercontent.com/125301714/218538641-1cc817c5-7bf6-4bb0-b3d4-8227a5aadc81.gif)
+
 
 Similarly, Space Doodles are non-dilutive offerings (they do not generate an additional Doodles NFT) that allow Doodles NFT owners to depict their original Doodle traveling through the cosmos in a variety of spaceships.
 
