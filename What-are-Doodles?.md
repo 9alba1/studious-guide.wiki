@@ -29,7 +29,7 @@ Through the community voting process, offshoot collections have been funded by t
 ![image](https://user-images.githubusercontent.com/125301714/218538148-878884df-4856-4b7e-ae76-b6183c44bd89.png)
 
 Similarly, Space Doodles are non-dilutive offerings (they do not generate an additional Doodles NFT) that allow Doodles NFT owners to depict their original Doodle traveling through the cosmos in a variety of spaceships.
-![imageedit_1_7826808134](https://user-images.githubusercontent.com/125301714/218538307-227a2527-6a39-4126-b36b-c138575cf31b.gif)
+
 
 The motivation behind making the Doodles collection was a desire to lighten up the NFT space with some wholesome content. With a focus on community and sustainability, the team aims to bring Doodles (and NFTs in general) into the mainstream.
 
